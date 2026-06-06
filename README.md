@@ -2,7 +2,7 @@
 
 A simple Python greeter project.
 
-## Instalation
+## Installation
 
 No dependencies required — just Python 3.
 
@@ -12,9 +12,9 @@ No dependencies required — just Python 3.
 python greet.py
 ```
 
-This wil print a greeting to the console.
+This will print a greeting to the console.
 
-## Runing Tests
+## Running Tests
 
 ```bash
 python -m pytest
